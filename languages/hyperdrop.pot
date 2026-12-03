@@ -1,0 +1,2296 @@
+# Copyright (C) 2026 Zyrix Technologies LLC
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: HyperDrop – Exclusive Drops & Access Codes for WooCommerce 1.0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hyperdrop\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-28T23:51:33+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: hyperdrop\n"
+
+#. Plugin Name of the plugin
+#: hyperdrop.php
+msgid "HyperDrop – Exclusive Drops & Access Codes for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: hyperdrop.php
+msgid "https://zyrixcode.com/hyperdrop"
+msgstr ""
+
+#. Description of the plugin
+#: hyperdrop.php
+msgid "Run exclusive product drops in WooCommerce. Lock a collection or a single product behind access codes, let shoppers request codes by email, schedule the launch and set limits — all enforced through checkout."
+msgstr ""
+
+#. Author of the plugin
+#: hyperdrop.php
+msgid "Zyrix Technologies LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: hyperdrop.php
+msgid "https://zyrixcode.com"
+msgstr ""
+
+#: hyperdrop.php:157
+msgid "HyperDrop requires WooCommerce to be active."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:27
+#: includes/class-hyperdrop-admin.php:168
+#: includes/class-hyperdrop-drop-products.php:105
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:57
+msgid "Go live? The drop becomes visible to the public (with its normal locks)."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:62
+msgid "Back to test mode"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:62
+msgid "🚀 Go live"
+msgstr ""
+
+#. translators: %s: drop name
+#: includes/class-hyperdrop-admin.php:89
+#, php-format
+msgid "%s is back in test mode — hidden from the public."
+msgstr ""
+
+#. translators: %s: drop name
+#: includes/class-hyperdrop-admin.php:89
+#, php-format
+msgid "%s is live! 🚀"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:100
+#: includes/class-hyperdrop-admin.php:340
+#: includes/class-hyperdrop-admin.php:351
+#: includes/class-hyperdrop-design.php:59
+#: includes/class-hyperdrop-drop-products.php:191
+#: includes/class-hyperdrop-wizard.php:531
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:122
+msgid "👁 HyperDrop: Shopper view"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:122
+msgid "🧪 HyperDrop"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:122
+msgid "🔒 HyperDrop"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:130
+msgid "Back to admin view (see everything)"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:130
+msgid "View the store as a shopper (locks apply to me)"
+msgstr ""
+
+#. translators: %d: number of drops
+#: includes/class-hyperdrop-admin.php:140
+#, php-format
+msgid "%d drop in test mode (hidden from the public)"
+msgid_plural "%d drops in test mode (hidden from the public)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hyperdrop-admin.php:169
+#: includes/class-hyperdrop-admin.php:381
+#: includes/class-hyperdrop-admin.php:588
+msgid "+ New exclusive drop"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:170
+#: includes/class-hyperdrop-admin.php:498
+#: includes/class-hyperdrop-admin.php:546
+#: includes/class-hyperdrop-admin.php:632
+#: includes/class-hyperdrop-wizard.php:49
+#: includes/class-hyperdrop-wizard.php:489
+msgid "Codes"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:171
+#: includes/class-hyperdrop-admin.php:817
+msgid "Create codes"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:172
+#: includes/class-hyperdrop-admin.php:547
+#: includes/class-hyperdrop-wizard.php:48
+#: includes/class-hyperdrop-wizard.php:488
+msgid "Limits"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:173
+msgid "Design"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:174
+msgid "Settings"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:175
+msgid "Pro"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:187
+#: includes/class-hyperdrop-admin.php:188
+#: includes/class-hyperdrop-admin.php:197
+#: includes/class-hyperdrop-admin.php:380
+msgid "HyperDrop"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:265
+#: includes/class-hyperdrop-admin.php:938
+msgid "Protected categories"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:273
+#: includes/class-hyperdrop-admin.php:939
+msgid "Product drops"
+msgstr ""
+
+#. translators: %s: category name
+#: includes/class-hyperdrop-admin.php:286
+#, php-format
+msgid "Category: %s"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:295
+msgid "Any drop or category"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:388
+msgid "👁 You are viewing the store as a shopper: locks apply to you too (drops in test mode stay visible to you). Switch back from the HyperDrop menu in the admin bar."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:425
+msgid "Discounts on codes"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:425
+msgid "Give a code a percentage or a fixed amount off each exclusive item."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:426
+msgid "Waitlist you approve"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:426
+msgid "Shoppers join a list; you pick who gets in, one by one or all at once."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:427
+msgid "Background images"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:427
+msgid "A photo behind the unlock card, inside it or full width, with a different image per drop."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:428
+msgid "CSV export"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:428
+msgid "Download your codes and sign-ups."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:432
+msgid "HyperDrop Pro"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:433
+msgid "Everything in HyperDrop is free and stays free. HyperDrop Pro is a separate add-on for stores that want more:"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:439
+msgid "Learn about HyperDrop Pro"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:469
+msgid "Category (preview)"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:469
+msgid "Category (hidden)"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:472
+msgid "Product drop"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:477
+msgid "Exclusive collections & drops"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:478
+msgid "Email sign-ups"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:480
+msgid "Exclusive orders"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:481
+msgid "Items sold"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:482
+msgid "Exclusive sales"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:488
+msgid "Your exclusive collections & drops"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:490
+msgid "Nothing is locked yet."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:491
+msgid "+ Set up your first exclusive drop"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:495
+#: includes/class-hyperdrop-admin.php:896
+msgid "Name"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:496
+#: includes/class-hyperdrop-admin.php:670
+msgid "Status"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:497
+msgid "Sign-ups"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:499
+msgid "Orders"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:529
+msgid "🧪 Test mode"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:531
+msgid "Hidden from the public. When live:"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-hyperdrop-admin.php:542
+#, php-format
+msgid "Products (%d)"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:544
+msgid "Edit product"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:548
+msgid "View"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:561
+msgid "Latest email sign-ups"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:563
+msgid "No sign-ups yet."
+msgstr ""
+
+#. translators: %s: time span, e.g. "5 mins"
+#: includes/class-hyperdrop-admin.php:574
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:580
+msgid "See all codes"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:587
+msgid "Quick actions"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:589
+msgid "Create / email codes"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:590
+#: includes/class-hyperdrop-wizard.php:239
+msgid "Set limits"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:591
+msgid "Protect a category"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:596
+msgid "Set up an exclusive launch"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:598
+msgid "Products → Categories → edit your \"Exclusive\" category → tick \"Protect this category\"."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:599
+msgid "Choose how people get codes: instant email or codes from you only."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:600
+msgid "Set limits (per item, per order, orders per customer, sign-up spots)."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:601
+msgid "Optional: add <code>[hyperdrop category=\"exclusive\"]</code> to the home page."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:602
+msgid "Create codes or email them to your VIP list."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:633
+msgid "Email requests"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:634
+msgid "Used at checkout"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:641
+msgid "All codes"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:644
+msgid "Any status"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:645
+#: includes/class-hyperdrop-admin.php:750
+msgid "Active"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:647
+#: includes/class-hyperdrop-admin.php:751
+msgid "Waiting"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:649
+#: includes/class-hyperdrop-admin.php:752
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:651
+msgid "Code or email"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:652
+msgid "Filter"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:667
+#: includes/class-hyperdrop-wizard.php:273
+msgid "Code"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:668
+#: includes/class-hyperdrop-admin.php:782
+msgid "Unlocks"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:669
+#: includes/class-hyperdrop-frontend.php:535
+#: includes/class-hyperdrop-frontend.php:792
+msgid "Email"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:671
+msgid "Uses"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:672
+#: includes/class-hyperdrop-admin.php:813
+msgid "Expires"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:673
+msgid "Emailed"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:674
+msgid "Actions"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:678
+msgid "No codes yet. Protect a category or turn on \"Exclusive drop\" on a product, then create codes or let shoppers request them."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:682
+msgid "Requested by email"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:682
+msgid "Created by admin"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:686
+msgid "Expired"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:694
+msgid "Resend"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:694
+msgid "Email code"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:697
+msgid "Enable"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:699
+msgid "Disable"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:701
+msgid "Delete"
+msgstr ""
+
+#. translators: 1: timezone, 2: current site time
+#: includes/class-hyperdrop-admin.php:727
+#, php-format
+msgid "Site time (%1$s) — now %2$s"
+msgstr ""
+
+#. translators: 1: current site time, 2: settings link
+#: includes/class-hyperdrop-admin.php:741
+#, php-format
+msgid "<strong>Your site clock is set to UTC</strong> (it thinks it is %1$s now). Code expiry dates and drop schedules use this clock, so times you enter may be hours off. <a href=\"%2$s\">Set your timezone</a> (pick your city, e.g. Chicago)."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:758
+msgid "Delete this code?"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:775
+msgid "Tip: first protect a category (Products → Categories → edit → Exclusive access) or turn on \"Exclusive drop\" on a product."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:785
+msgid "Any drop or protected category"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:790
+msgid "Send to emails"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:793
+msgid "Optional. One email per line (or comma separated). Each person gets their own code by email. Leave empty to just create codes you share yourself."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:797
+msgid "How many codes"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:799
+msgid "Used only when no emails are entered."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:802
+msgid "Custom code"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:804
+msgid "Optional. Creates one shared code with this exact text (e.g. for an Instagram story). Pair it with a higher \"Max uses\"."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:807
+msgid "Max uses per code"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:809
+msgid "Product drops: number of orders. Categories: number of times the code can be entered (people/devices). 0 = unlimited."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:830
+msgid "Code prefix"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:832
+msgid "Generated codes look like PREFIX-ABCD-2345. Leave empty for no prefix."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:835
+msgid "Email subject"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:839
+msgid "Email heading"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:843
+msgid "Email message"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:845
+msgid "Placeholders: {code}, {product}, {site}, {link}. A one-tap \"unlock\" button is added below the message automatically."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:848
+#: includes/class-hyperdrop-design.php:171
+msgid "Button text"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:852
+msgid "Store language"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:855
+msgid "Same as the site language"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:858
+msgid "Match each shopper (English or Spanish)"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:860
+msgid "Language of everything shoppers see: the unlock card, messages, and the code emails. The admin screens follow your own profile language."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:861
+msgid "\"Match each shopper\": people whose phone or browser is in Spanish see Spanish, everyone else sees English. Their code emails, and the \"It's live!\" email, use the same language. Emails you send from the admin (like a VIP list) use the site language."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:862
+msgid "Custom email texts saved above are sent exactly as written — leave them empty to use the translated defaults."
+msgstr ""
+
+#. translators: %d: number of sign-ups
+#: includes/class-hyperdrop-admin.php:879
+#, php-format
+msgid "%d signed up"
+msgid_plural "%d signed up"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hyperdrop-admin.php:881
+#: includes/class-hyperdrop-wizard.php:402
+msgid "No limit"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:904
+msgid "limits active"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:904
+msgid "Open to everyone — limits paused"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:935
+msgid "Leave a box empty for no limit. Limits apply while a collection or drop is locked, and are checked when adding to cart and again at checkout."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:938
+msgid "No protected categories yet. Go to Products → Categories, edit one and tick \"Protect this category\"."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:939
+msgid "No product drops yet. Edit a product and turn on \"Exclusive drop\" in its Exclusive Drop tab."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:942
+msgid "Codes & security"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:954
+msgid "\"Orders per customer\" matches by store account and by email — including the email the access code was sent to — so using a different billing email won't get around it."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:955
+msgid "Save limits"
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:985
+msgid "Limits saved."
+msgstr ""
+
+#. translators: %s: current site time
+#: includes/class-hyperdrop-admin.php:1087
+#, php-format
+msgid "That expiry time has already passed on the site clock (it is %s now). Codes not created."
+msgstr ""
+
+#. translators: %s: code
+#: includes/class-hyperdrop-admin.php:1107
+#, php-format
+msgid "Created code %s."
+msgstr ""
+
+#. translators: 1: emails sent, 2: total
+#: includes/class-hyperdrop-admin.php:1120
+#, php-format
+msgid "Emailed %1$d of %2$d codes."
+msgstr ""
+
+#. translators: %d: number of codes
+#: includes/class-hyperdrop-admin.php:1130
+#, php-format
+msgid "Created %d code."
+msgid_plural "Created %d codes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hyperdrop-admin.php:1141
+msgid "Code not found."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:1146
+msgid "Code emailed."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:1146
+msgid "Email could not be sent. Check your site email setup."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:1150
+msgid "Code disabled."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:1154
+msgid "Code enabled."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:1158
+msgid "Code deleted."
+msgstr ""
+
+#: includes/class-hyperdrop-admin.php:1176
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:65
+msgid "That code already exists."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:95
+msgid "Could not create the code."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:146
+#: includes/class-hyperdrop-frontend.php:181
+#: includes/class-hyperdrop-frontend.php:280
+msgid "That code is not valid."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:149
+msgid "That code has not been activated yet."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:152
+msgid "That code is no longer active."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:155
+msgid "That code has expired."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:172
+msgid "That code is for a different collection."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:175
+msgid "That code has reached its limit."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:198
+msgid "That code is for a different product."
+msgstr ""
+
+#: includes/class-hyperdrop-codes.php:201
+msgid "That code has already been used."
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:64
+msgid "Design reset to defaults."
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:68
+msgid "Design saved."
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:146
+msgid "Unlock card design"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:147
+msgid "How the \"Enter your access code\" card looks on your store. Changes show in the preview right away — click Save to publish them."
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:151
+msgid "Card"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:155
+msgid "Theme"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:156
+msgid "Light"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:157
+msgid "Dark"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:158
+msgid "Glass"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:166
+msgid "Button color"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:168
+msgid "Leave empty to use your theme's buttons."
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:175
+msgid "Rounded corners"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:179
+msgid "Card width"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:183
+msgid "Show the 🔒 icon"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:187
+msgid "Save design"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:188
+msgid "Reset the card design to the defaults?"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:188
+msgid "Reset to defaults"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:193
+msgid "Preview"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:198
+#: includes/class-hyperdrop-frontend.php:684
+#: includes/class-hyperdrop-wizard.php:468
+msgid "Exclusive"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:199
+#: includes/class-hyperdrop-frontend.php:459
+#: includes/class-hyperdrop-term-admin.php:51
+#: includes/class-hyperdrop-wizard.php:215
+msgid "This collection is exclusive. Enter your access code to view it."
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:201
+#: includes/class-hyperdrop-enforce.php:156
+#: includes/class-hyperdrop-frontend.php:506
+#: includes/class-hyperdrop-frontend.php:507
+#: includes/class-hyperdrop-frontend.php:764
+#: includes/class-hyperdrop-frontend.php:765
+msgid "Access code"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:202
+#: includes/class-hyperdrop-frontend.php:508
+#: includes/class-hyperdrop-frontend.php:766
+msgid "Unlock"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:205
+msgid "50 spots left"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:206
+#: includes/class-hyperdrop-frontend.php:554
+msgid "Don't have a code? Get one by email:"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:209
+#: includes/class-hyperdrop-frontend.php:554
+msgid "Send my code"
+msgstr ""
+
+#: includes/class-hyperdrop-design.php:215
+msgid "Fonts and default button styles come from your theme, so the real card may look slightly different."
+msgstr ""
+
+#. translators: %d: stock
+#: includes/class-hyperdrop-drop-products.php:55
+#, php-format
+msgid "%d in stock"
+msgstr ""
+
+#. translators: %d: stock
+#: includes/class-hyperdrop-drop-products.php:55
+msgid "In stock"
+msgstr ""
+
+#. translators: %d: stock
+#: includes/class-hyperdrop-drop-products.php:55
+msgid "Out of stock"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:70
+msgid "In a subcategory of this drop. Edit the product to change its categories."
+msgstr ""
+
+#. translators: %s: subcategory
+#: includes/class-hyperdrop-drop-products.php:70
+#, php-format
+msgid "via %s"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:72
+msgid "Remove from drop"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:72
+#: includes/class-hyperdrop-wizard.php:117
+msgid "Remove"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:74
+msgid "+ Add"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:85
+msgid "Collection not found."
+msgstr ""
+
+#. translators: %s: collection name
+#: includes/class-hyperdrop-drop-products.php:109
+#, php-format
+msgid "Products in %s"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:112
+msgid "View on store"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:113
+msgid "Drop settings"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:115
+msgid "Removing a product only takes it out of this collection (its other categories stay) — it becomes a normal product again."
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:123
+msgid "No products in this drop yet — add some below."
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:126
+msgid "Filter…"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:127
+msgid "Remove the ticked products from this drop?"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:127
+msgid "Remove selected"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:130
+#: includes/class-hyperdrop-drop-products.php:170
+msgid "Product"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:130
+#: includes/class-hyperdrop-drop-products.php:170
+msgid "Price"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:130
+#: includes/class-hyperdrop-drop-products.php:170
+msgid "Stock"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:130
+msgid "Also in"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:155
+msgid "Add products"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:162
+msgid "Every product is already in this drop."
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:165
+msgid "Search products by name or SKU…"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:166
+msgid "Add selected to drop"
+msgstr ""
+
+#: includes/class-hyperdrop-drop-products.php:170
+msgid "Categories"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-hyperdrop-drop-products.php:229
+#, php-format
+msgid "Added %d product to the drop."
+msgid_plural "Added %d products to the drop."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: count
+#: includes/class-hyperdrop-drop-products.php:231
+#, php-format
+msgid "Removed %d product from the drop."
+msgid_plural "Removed %d products from the drop."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hyperdrop-drop-products.php:233
+msgid "Nothing selected."
+msgstr ""
+
+#: includes/class-hyperdrop-drop.php:47
+msgid "Instant — email a code automatically"
+msgstr ""
+
+#: includes/class-hyperdrop-drop.php:48
+msgid "Off — codes only from me"
+msgstr ""
+
+#: includes/class-hyperdrop-enforce.php:46
+msgid "This product is an exclusive drop. Enter your access code on the product page to buy it."
+msgstr ""
+
+#: includes/class-hyperdrop-enforce.php:85
+msgid "An exclusive item"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-hyperdrop-enforce.php:87
+#, php-format
+msgid "\"%s\" is an exclusive drop and needs a valid access code."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:70
+msgid "Your session expired. Please try again."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:186
+#: includes/class-hyperdrop-frontend.php:289
+msgid "Too many attempts. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:191
+#: includes/class-hyperdrop-frontend.php:231
+#: includes/class-hyperdrop-frontend.php:294
+#: includes/class-hyperdrop-frontend.php:345
+#: includes/class-hyperdrop-frontend.php:754
+msgid "This drop has ended."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-hyperdrop-frontend.php:204
+#: includes/class-hyperdrop-frontend.php:315
+#, php-format
+msgid "Code saved! You'll get in the moment the drop opens on %s."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:207
+msgid "Unlocked! You now have access to this drop."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:222
+#: includes/class-hyperdrop-frontend.php:336
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:226
+#: includes/class-hyperdrop-frontend.php:340
+msgid "Too many requests. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:262
+#: includes/class-hyperdrop-frontend.php:375
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:266
+msgid "The code for this email has already been used."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:270
+#: includes/class-hyperdrop-frontend.php:379
+msgid "Check your inbox — we just emailed your access code."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:318
+msgid "Unlocked! Welcome to the exclusive collection."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-hyperdrop-frontend.php:417
+#, php-format
+msgid "This drop ended on %s. Thanks to everyone who joined!"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-hyperdrop-frontend.php:421
+#, php-format
+msgid "Drops %s"
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:422
+msgid "Starts in"
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:424
+msgid "Your code is saved — you'll get in the moment it opens. Keep this page handy!"
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:426
+msgid "Have a code already? Enter it now and you're in as soon as it opens."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:431
+msgid "Ends in"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-hyperdrop-frontend.php:435
+#, php-format
+msgid "Opens to everyone on %s"
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:458
+msgid "This collection is exclusive. Enter your access code to shop it."
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:470
+#: includes/class-hyperdrop-frontend.php:748
+msgid "🧪 Test mode — only admins can see this drop. Visitors get a \"page not found\"."
+msgstr ""
+
+#. translators: %s: collection name
+#: includes/class-hyperdrop-frontend.php:487
+#, php-format
+msgid "Part of the %s collection"
+msgstr ""
+
+#. translators: %s: collection name
+#: includes/class-hyperdrop-frontend.php:487
+msgid "🔒 Exclusive access"
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:513
+#: includes/class-hyperdrop-frontend.php:771
+msgid "All spots are taken — no more codes are being given out."
+msgstr ""
+
+#. translators: %d: spots left
+#: includes/class-hyperdrop-frontend.php:520
+#: includes/class-hyperdrop-frontend.php:778
+#, php-format
+msgid "Only %d spot left"
+msgid_plural "%d spots left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hyperdrop-frontend.php:536
+#: includes/class-hyperdrop-frontend.php:793
+msgid "you@example.com"
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:662
+msgid "🔓 Exclusive access unlocked"
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:670
+msgid "Drop ends in"
+msgstr ""
+
+#: includes/class-hyperdrop-frontend.php:738
+#: includes/class-hyperdrop-product-admin.php:82
+msgid "This is an exclusive drop. Enter your access code to shop."
+msgstr ""
+
+#: includes/class-hyperdrop-gate.php:148
+msgid "Invalid product ID."
+msgstr ""
+
+#: includes/class-hyperdrop-gate.php:235
+msgid "🔒 Price revealed with access code"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:20
+msgid "Max per item"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:20
+msgid "Units of each product a customer can buy in one order."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:21
+msgid "Max items per order"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:21
+msgid "Total units from the whole collection in one order."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:22
+#: includes/class-hyperdrop-wizard.php:248
+msgid "Orders per customer"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:22
+msgid "How many orders one customer (by account or email) can place."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:23
+msgid "Max email sign-ups"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:23
+msgid "Total people who can request a code by email. When full, the form says all spots are taken."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:24
+msgid "Devices per code"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:24
+msgid "How many times an emailed code can be entered. Limits sharing."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:25
+msgid "Orders per code"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:25
+msgid "How many orders an emailed code can be used on."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:32
+msgid "Code attempts per visitor"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:32
+msgid "Wrong or right code entries allowed per visitor (IP) every 10 minutes. Stops people guessing codes."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:33
+msgid "Code requests per visitor"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:33
+msgid "Email code requests allowed per visitor (IP) every 10 minutes. Stops spam."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:34
+msgid "Different emails per visitor"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:34
+msgid "How many different email addresses one visitor (IP) can request codes for in 24 hours. Stops one person collecting extra codes."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:35
+msgid "Sends per email"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:35
+msgid "How many times the same email can request (or re-send) its code in 24 hours."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:36
+msgid "Emailed codes expire after (days)"
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:36
+msgid "Applies to codes shoppers request by email from now on. 0 = never expire."
+msgstr ""
+
+#. translators: %s: collection or product name
+#: includes/class-hyperdrop-limits.php:181
+#, php-format
+msgid "Sorry — all spots for %s are taken."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:191
+msgid "You've already requested codes for other email addresses. Please use the email you signed up with."
+msgstr ""
+
+#: includes/class-hyperdrop-limits.php:199
+msgid "We already sent your code to this email. Please check your inbox and spam folder."
+msgstr ""
+
+#. translators: 1: max quantity, 2: product name
+#: includes/class-hyperdrop-limits.php:277
+#, php-format
+msgid "Exclusive limit: you can buy up to %1$d of \"%2$s\" per order."
+msgid_plural "Exclusive limit: you can buy up to %1$d of \"%2$s\" per order."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: max items, 2: collection name
+#: includes/class-hyperdrop-limits.php:285
+#, php-format
+msgid "Exclusive limit: up to %1$d item from %2$s per order."
+msgid_plural "Exclusive limit: up to %1$d items from %2$s per order."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of orders, 2: collection name
+#: includes/class-hyperdrop-limits.php:362
+#, php-format
+msgid "Exclusive limit: %1$d order per customer for %2$s, and you have already ordered."
+msgid_plural "Exclusive limit: %1$d orders per customer for %2$s, and you have reached it."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: quantity
+#: includes/class-hyperdrop-limits.php:377
+#, php-format
+msgid "Limit %d per order"
+msgstr ""
+
+#. translators: %d: quantity
+#: includes/class-hyperdrop-limits.php:381
+#, php-format
+msgid "max %d exclusive items per order"
+msgstr ""
+
+#. translators: %d: orders
+#: includes/class-hyperdrop-limits.php:385
+#, php-format
+msgid "%d order per customer"
+msgid_plural "%d orders per customer"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-hyperdrop-mailer.php:11
+msgid "Your access code for {product}"
+msgstr ""
+
+#: includes/class-hyperdrop-mailer.php:12
+msgid "You're in 🔓"
+msgstr ""
+
+#: includes/class-hyperdrop-mailer.php:13
+msgid ""
+"Here's your exclusive access code for {product}:\n"
+"\n"
+"{code}\n"
+"\n"
+"Tap the button below to unlock it instantly, or enter the code on the product page."
+msgstr ""
+
+#: includes/class-hyperdrop-mailer.php:14
+msgid "Unlock now"
+msgstr ""
+
+#. translators: %s: collection or product name
+#: includes/class-hyperdrop-mailer.php:76
+#, php-format
+msgid "%s is live now 🔥"
+msgstr ""
+
+#: includes/class-hyperdrop-mailer.php:77
+msgid "It's live!"
+msgstr ""
+
+#. translators: %s: collection or product name
+#: includes/class-hyperdrop-mailer.php:79
+#, php-format
+msgid "The exclusive drop you signed up for — %s — just opened. Tap below to get in before it sells out."
+msgstr ""
+
+#: includes/class-hyperdrop-mailer.php:80
+msgid "Your access code:"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-hyperdrop-mailer.php:86
+#, php-format
+msgid "Ends %s."
+msgstr ""
+
+#: includes/class-hyperdrop-mailer.php:88
+msgid "Shop the drop"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-hyperdrop-mailer.php:141
+#, php-format
+msgid "The drop opens on %s — your code works from then. Save this email!"
+msgstr ""
+
+#: includes/class-hyperdrop-migrate.php:133
+msgid "HyperDrop:"
+msgstr ""
+
+#: includes/class-hyperdrop-migrate.php:133
+msgid "Please deactivate and delete the old \"Zyrix Exclusive Drops\" plugin. HyperDrop is its new version — your codes, settings and order history move over automatically as soon as the old one is deactivated."
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:19
+msgid "Exclusive Drop"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:37
+msgid "Exclusive drop"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:38
+msgid "Require an access code to buy this product."
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:45
+#: includes/class-hyperdrop-term-admin.php:30
+msgid "Test mode"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:46
+#: includes/class-hyperdrop-term-admin.php:31
+msgid "🧪 Only admins can see this drop (visitors get \"page not found\"). Untick to go live."
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:56
+#: includes/class-hyperdrop-term-admin.php:41
+msgid "Code requests"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:60
+msgid "How shoppers without a code can request one from the product page."
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:66
+msgid "Max quantity per code"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:69
+msgid "Unlimited"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:72
+msgid "Limits how many units one code can buy. Helps stop resellers."
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:80
+#: includes/class-hyperdrop-term-admin.php:50
+msgid "Locked message"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:91
+msgid "Manage codes for this drop"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:138
+msgid "Drop"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:152
+#: includes/class-hyperdrop-term-admin.php:132
+msgid "Drop ended"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:154
+msgid "Locked behind access codes"
+msgstr ""
+
+#: includes/class-hyperdrop-product-admin.php:156
+#: includes/class-hyperdrop-term-admin.php:136
+msgid "Released to the public"
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:40
+msgid "HyperDrop schedule not saved:"
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:68
+#: includes/class-hyperdrop-wizard.php:484
+msgid "Drop starts"
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:68
+msgid "Optional. Before this, the page shows \"Coming soon\" with a countdown. People can sign up and enter codes early. Empty = live now."
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:69
+#: includes/class-hyperdrop-schedule.php:188
+msgid "Open to everyone"
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:69
+msgid "Optional. From this time anyone can see and buy — no code needed."
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:70
+#: includes/class-hyperdrop-wizard.php:485
+msgid "Drop ends"
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:70
+msgid "Optional. After this nobody can buy, and the page says the drop has ended."
+msgstr ""
+
+#. translators: 1: timezone, 2: current site time
+#: includes/class-hyperdrop-schedule.php:84
+#, php-format
+msgid "Times use the site clock: %1$s — now %2$s."
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:86
+msgid "Email everyone with a code when the drop starts (\"It's live!\")"
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:173
+msgid "The public release must be after the start time."
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:176
+msgid "The end time must be after the start time."
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:179
+msgid "The end time must be after the public release."
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:186
+msgid "Coming soon"
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:187
+msgid "Live — code holders"
+msgstr ""
+
+#: includes/class-hyperdrop-schedule.php:189
+msgid "Ended"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-hyperdrop-schedule.php:203
+#, php-format
+msgid "starts %s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-hyperdrop-schedule.php:207
+#, php-format
+msgid "public %s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-hyperdrop-schedule.php:211
+#, php-format
+msgid "ends %s"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:25
+#: includes/class-hyperdrop-term-admin.php:71
+#: includes/class-hyperdrop-term-admin.php:76
+msgid "Exclusive access"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:26
+msgid "Protect this category — only people with an access code can shop it"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:27
+msgid "Products here (and in child categories) are hidden from the shop, search and home page until the visitor unlocks the category. Shop managers always see everything."
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:34
+msgid "Before unlocking, visitors…"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:35
+msgid "can't see it — the category page and its products are hidden"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:36
+msgid "can see it (preview) — category and products are public, buying needs a code"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:37
+msgid "Preview: hide prices until unlocked"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:38
+msgid "Use preview if your theme hides empty categories (the category tile disappears for visitors in \"hidden\" mode)."
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:45
+#: includes/class-hyperdrop-wizard.php:257
+msgid "Devices per emailed code"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:47
+msgid "How many times a code someone requests by email can be entered (e.g. phone + laptop). Limits sharing. 0 = unlimited."
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:78
+msgid "Manage products in this drop"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:78
+msgid "Manage codes for this category"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:115
+#: includes/class-hyperdrop-wizard.php:47
+#: includes/class-hyperdrop-wizard.php:478
+msgid "Access"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:125
+msgid "Protected by a parent category"
+msgstr ""
+
+#: includes/class-hyperdrop-term-admin.php:135
+msgid "Protected"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:45
+msgid "What to lock"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:46
+#: includes/class-hyperdrop-wizard.php:469
+msgid "Products"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:50
+msgid "Review"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:56
+msgid "New exclusive drop"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:57
+msgid "Exit"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:72
+msgid "What do you want to make exclusive?"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:73
+msgid "You can change everything later."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:78
+msgid "A new exclusive collection"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:79
+msgid "Creates a category. Its page and products are hidden until people unlock it."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:84
+msgid "An existing category"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:85
+msgid "Lock a category you already have, like \"Exclusive\"."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:90
+msgid "A single product"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:91
+msgid "Product stays visible, but only people with a code can buy it."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:96
+msgid "Collection name"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:97
+msgid "e.g. Exclusive"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:98
+msgid "Shown on the unlock page and in the menu."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:101
+msgid "Category"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:111
+#: includes/class-hyperdrop-wizard.php:470
+msgid "Category image"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:111
+#: includes/class-hyperdrop-wizard.php:239
+#: includes/class-hyperdrop-wizard.php:287
+#: includes/class-hyperdrop-wizard.php:308
+msgid "(optional)"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:116
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:116
+msgid "Change image"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:119
+msgid "Upload a new picture or pick one from your Media Library. Shown on the category tile and page, depending on your theme."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:130
+msgid "Which products go in this collection?"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:131
+msgid "Which product is the exclusive drop?"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:132
+msgid "Ticked products are added to the collection (they keep their other categories). Products already in the category stay in it."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:133
+msgid "Search products…"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:154
+msgid "How do people get access?"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:159
+msgid "Instant"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:160
+msgid "Shoppers enter their email and get a code right away."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:166
+msgid "Codes from me only"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:167
+msgid "No sign-up form. You hand out codes (VIP list, Instagram, etc)."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:171
+msgid "When does it launch?"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:175
+#: includes/class-hyperdrop-wizard.php:486
+msgid "Right away"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:176
+msgid "Opens as soon as you go live."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:180
+msgid "At a set time"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:181
+msgid "Shows \"Coming soon\" with a countdown until then."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:185
+msgid "Launch time"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:188
+msgid "People can sign up and enter codes early."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:189
+msgid "Email everyone with a code when it starts (\"It's live!\")"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:193
+#: includes/class-hyperdrop-wizard.php:253
+msgid "Advanced settings"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:193
+#: includes/class-hyperdrop-wizard.php:253
+msgid "Optional — the defaults work for most drops"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:196
+msgid "Before unlocking, what can visitors see?"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:200
+msgid "Nothing — keep it secret"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:201
+msgid "Category page and products are hidden everywhere until unlocked. Some themes also hide the category tile."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:205
+msgid "A preview — show it off"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:206
+msgid "Category and products are visible (home page, shop, menus). Buying needs a code."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:210
+msgid "Hide prices until unlocked"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:214
+msgid "Message on the locked page"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:218
+msgid "Open it to everyone at a set time"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:221
+msgid "After this, no code is needed."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:225
+msgid "End the drop at a set time"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:228
+msgid "After this nobody can buy, and the page says the drop has ended."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:240
+msgid "Keep it fair and stop resellers. Turn on only what you need."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:242
+msgid "✨ Use recommended"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:244
+msgid "Recommended for hype drops: 1 of each item per order, and 1 order per customer."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:247
+msgid "Each item, per order"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:247
+msgid "Stops one person buying a whole stack of the same item."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:248
+msgid "How many times one person can buy from this drop. Matched by account and email."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:249
+msgid "Sign-up spots"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:249
+msgid "Only the first people to sign up get a code. Shows \"spots left\"."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:256
+msgid "Exclusive items per order"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:256
+msgid "Total from the whole collection in one order."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:257
+msgid "Phone + laptop = 2. Stops people sharing their code."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:258
+msgid "Orders per emailed code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:258
+msgid "How many orders one emailed code can be used on."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:266
+#: includes/class-hyperdrop-wizard.php:756
+msgid "Your drop code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:267
+msgid "This is how people get in. Email it below, or post it on Instagram or in a newsletter."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:268
+msgid "One code for everyone: email it, post it, or add a discount to it. Shoppers who sign up still get their own code by email too."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:276
+msgid "Make a new random code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:276
+msgid "Generate"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:278
+msgid "Use the random one or type your own, like VIPLAUNCH. Letters, numbers and dashes."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:281
+msgid "How many people can use it"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:283
+msgid "0 = no limit"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:287
+msgid "Share it"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:293
+msgid "Email it to people"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:293
+msgid "Your VIP list, past customers or friends. Each email has a one-tap unlock link."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:296
+msgid "Email addresses"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:298
+msgid "One per line or comma separated."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:300
+msgid "Send everyone this code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:301
+msgid "Send each person their own code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:301
+msgid "— safer, can't be passed around"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:308
+msgid "Discount"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:317
+msgid "Review & launch"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:321
+msgid "🧪 Launch in test mode"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:322
+msgid "Only admins can see and test the drop. Visitors see nothing until you click \"Go live\" on the dashboard. Use \"View the store as a shopper\" in the admin bar to try the full shopper experience."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:328
+msgid "← Back"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:330
+msgid "Next →"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:331
+msgid "🚀 Launch exclusive drop"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:367
+msgid "Category image updated"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:371
+msgid "Category image removed"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:398
+msgid "Less"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:400
+msgid "More"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:445
+msgid "Pick at least one product."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:446
+msgid "Pick the product for this drop."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:447
+msgid "Give your collection a name."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:448
+msgid "The code needs at least 4 letters or numbers."
+msgstr ""
+
+#. translators: 1: how many people can use the code, 2: number of emails
+#: includes/class-hyperdrop-wizard.php:450
+#, php-format
+msgid "The code can be used by %1$d people, but you are emailing %2$d. Raise the number, or set it to 0 for no limit."
+msgstr ""
+
+#. translators: %d: number of email addresses
+#: includes/class-hyperdrop-wizard.php:453
+#, php-format
+msgid "%d emails."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:454
+msgid "1 email."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:455
+msgid "Enter a number for each limit that is on, or turn it off."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:456
+msgid "The Media Library could not load. Reload the page and try again."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:457
+msgid "Choose a category image"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:458
+msgid "Use this image"
+msgstr ""
+
+#. translators: %s/%d: value filled in by the wizard (name, number or date).
+#: includes/class-hyperdrop-wizard.php:460
+#, php-format
+msgid "%d selected"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:461
+msgid "Enter the shared code."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:462
+msgid "Add at least one email, or untick the VIP list."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:463
+msgid "Pick a date and time, or untick that option."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:464
+msgid "Opening to everyone must be after the start."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:465
+msgid "The end must be after the start."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:466
+msgid "The end must be after opening to everyone."
+msgstr ""
+
+#. translators: %d: number of people
+#: includes/class-hyperdrop-wizard.php:472
+#, php-format
+msgid "emailed to %d people"
+msgstr ""
+
+#. translators: %d: number of people
+#: includes/class-hyperdrop-wizard.php:474
+#, php-format
+msgid "personal codes emailed to %d people"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:475
+msgid "sign-ups get their own code by email"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:476
+msgid "New image"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:477
+msgid "Removed"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:479
+msgid "Before unlocking"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:480
+msgid "Hidden — secret until unlocked"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:481
+msgid "Preview — visible, buying needs a code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:482
+msgid ", prices hidden"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:483
+msgid "Opens to everyone"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:487
+msgid "\"It's live!\" email"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:490
+msgid "None"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:491
+msgid "Not scheduled (stays exclusive)"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:492
+msgid "New collection: "
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:493
+msgid "Category: "
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:494
+msgid "Product: "
+msgstr ""
+
+#. translators: 1: first value, 2: second value (filled in by the wizard).
+#: includes/class-hyperdrop-wizard.php:496
+#, php-format
+msgid "Shared code %1$s (%2$s people)"
+msgstr ""
+
+#. translators: %s/%d: value filled in by the wizard (name, number or date).
+#: includes/class-hyperdrop-wizard.php:500
+#, php-format
+msgid "%s of each item per order"
+msgstr ""
+
+#. translators: %s/%d: value filled in by the wizard (name, number or date).
+#: includes/class-hyperdrop-wizard.php:502
+#, php-format
+msgid "%s exclusive items per order"
+msgstr ""
+
+#. translators: %s/%d: value filled in by the wizard (name, number or date).
+#: includes/class-hyperdrop-wizard.php:504
+#, php-format
+msgid "%s orders per customer"
+msgstr ""
+
+#. translators: %s/%d: value filled in by the wizard (name, number or date).
+#: includes/class-hyperdrop-wizard.php:506
+#, php-format
+msgid "%s sign-up spots"
+msgstr ""
+
+#. translators: %s/%d: value filled in by the wizard (name, number or date).
+#: includes/class-hyperdrop-wizard.php:508
+#, php-format
+msgid "%s devices per code"
+msgstr ""
+
+#. translators: %s/%d: value filled in by the wizard (name, number or date).
+#: includes/class-hyperdrop-wizard.php:510
+#, php-format
+msgid "%s orders per code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:514
+msgid "1 exclusive item per order"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:515
+msgid "1 order per customer"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:516
+msgid "1 sign-up spot"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:517
+msgid "1 device per code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:518
+msgid "1 order per code"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:561
+msgid "Please pick a product."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:578
+msgid "Please name the collection."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:599
+msgid "Category not found."
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/class-hyperdrop-wizard.php:628
+#, php-format
+msgid "%d product in the collection"
+msgid_plural "%d products in the collection"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: date
+#: includes/class-hyperdrop-wizard.php:637
+#, php-format
+msgid "Drop starts %s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-hyperdrop-wizard.php:637
+msgid "\"It's live!\" email scheduled"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-hyperdrop-wizard.php:641
+#, php-format
+msgid "Drop ends %s"
+msgstr ""
+
+#. translators: 1: code that was taken, 2: new code
+#: includes/class-hyperdrop-wizard.php:666
+#, php-format
+msgid "%1$s was already taken, so your drop code is %2$s"
+msgstr ""
+
+#. translators: %s: error
+#: includes/class-hyperdrop-wizard.php:671
+#, php-format
+msgid "Shared code not created: %s"
+msgstr ""
+
+#. translators: %s: code
+#: includes/class-hyperdrop-wizard.php:676
+#, php-format
+msgid "Shared code %s created"
+msgstr ""
+
+#. translators: 1: sent, 2: total
+#: includes/class-hyperdrop-wizard.php:699
+#, php-format
+msgid "Emailed personal codes to %1$d of %2$d people"
+msgstr ""
+
+#. translators: 1: code, 2: sent, 3: total
+#: includes/class-hyperdrop-wizard.php:701
+#, php-format
+msgid "Emailed %1$s to %2$d of %3$d people"
+msgstr ""
+
+#. translators: 1: number of people who can use the code, 2: number emailed
+#: includes/class-hyperdrop-wizard.php:704
+#, php-format
+msgid "Heads up: the code works for %1$d people but you emailed %2$d."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:709
+msgid "🧪 In test mode — only admins can see it. Click \"Go live\" on the dashboard when ready."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:733
+msgid "Start a new exclusive drop"
+msgstr ""
+
+#. translators: %s: name
+#: includes/class-hyperdrop-wizard.php:744
+#, php-format
+msgid "%s is now exclusive!"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:756
+msgid "Post it, or send it to the people you want to let in:"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:759
+#: includes/class-hyperdrop-wizard.php:767
+msgid "Copied!"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:759
+#: includes/class-hyperdrop-wizard.php:767
+msgid "Copy"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:764
+msgid "Want the unlock box on your home page?"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:764
+msgid "Paste this into a Shortcode block on the home page:"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:771
+msgid "Tip: you are logged in as an admin, so you see everything. Open the store in a private window to see what shoppers see."
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:774
+msgid "View it on the store"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:775
+msgid "See codes"
+msgstr ""
+
+#: includes/class-hyperdrop-wizard.php:776
+msgid "Go to dashboard"
+msgstr ""
